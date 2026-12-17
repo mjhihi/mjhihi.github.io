@@ -274,6 +274,12 @@
             animation: float 4s ease-in-out infinite 1s;
         }
 
+        .badge-3 {
+            bottom: -5%;
+            right: -10px;
+            animation: float 4s ease-in-out infinite 2s;
+        }
+
         .badge-icon {
             font-size: 1.2rem;
         }
@@ -845,6 +851,45 @@
             font-family: 'Cormorant Garamond', serif;
         }
 
+        .course-card {
+            width: 280px;
+            background: var(--warm-white);
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.3);
+            color: var(--espresso);
+        }
+
+        .course-thumb {
+            height: 150px;
+            background: linear-gradient(135deg, var(--caramel) 0%, var(--terracotta) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: var(--warm-white);
+            font-weight: 600;
+        }
+
+        .course-body {
+            padding: 1.25rem 1.5rem;
+        }
+
+        .course-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin: 0 !important;
+            opacity: 1 !important;
+        }
+
+        .course-meta {
+            font-size: 0.85rem;
+            color: var(--coffee);
+            margin: 0.25rem 0 0 !important;
+            opacity: 1 !important;
+        }
+
         @media (max-width: 968px) {
             .featured-project {
                 grid-template-columns: 1fr;
@@ -866,6 +911,7 @@
             <li><a href="#skills">Skills</a></li>
             <li><a href="#experience">Experience</a></li>
             <li><a href="#education">Education</a></li>
+            <li><a href="#korean">Korean</a></li>
             <li><a href="#projects">Projects</a></li>
             <li><a href="#publications">Publications</a></li>
             <li><a href="#contact">Contact</a></li>
@@ -880,19 +926,23 @@
                 <span>Data Scientist & Researcher</span>
             </h1>
             <p class="hero-tagline">
-                Turning complex data into meaningful insights for higher education. Ph.D. in Educational Psychology with 7+ years in institutional research, program assessment, and compliance reporting.
+                Turning complex data into meaningful insights for higher education. Ph.D. in Educational Psychology with 7+ years in institutional research, program assessment, and compliance reporting. Now building a Korean learning game app and creating a Korean language course for Udemy.
             </p>
             <div class="hero-cta">
                 <a href="#contact" class="btn btn-primary">Get in Touch</a>
-                <a href="#projects" class="btn btn-secondary">View Projects</a>
+                <a href="#korean" class="btn btn-secondary">Korean Learning Projects</a>
             </div>
         </div>
         <div class="hero-visual">
             <div class="hero-image-frame">
                 <img src="profile.jpg" alt="Nayoung Kim" class="profile-photo">
                 <div class="floating-badge badge-1">
-                    <span class="badge-icon">🎓</span>
-                    <span>Ph.D., UIUC</span>
+                    <span class="badge-icon">🎮</span>
+                    <span>Korean Game Dev</span>
+                </div>
+                <div class="floating-badge badge-3">
+                    <span class="badge-icon">🇰🇷</span>
+                    <span>Korean Teacher</span>
                 </div>
                 <div class="floating-badge badge-2">
                     <span class="badge-icon">☕</span>
@@ -910,7 +960,7 @@
                     I'm a data-driven higher education professional with a blend of academic rigor and practical analytics expertise. With a Ph.D. in Educational Psychology (Cognitive Science of Teaching and Learning) from the University of Illinois Urbana-Champaign, I turn complex datasets into actionable insights that support strategic planning, assessment, and accreditation.
                 </p>
                 <p>
-                    I currently serve as Director of Program Planning, Implementation, and Assessment at the East Carolina University School of Dental Medicine, where I produce reports and analyses for leadership, support admissions decisions with applicant data, and coordinate CODA and SACSCOC accreditation materials. Before that, as Director of Institutional Research at Pitt Community College, I built ETL pipelines, Tableau dashboards, and enrollment forecasts, and prepared IPEDS and UNC System reports. My research background in psycholinguistics gives me a deep understanding of how people learn and process information—knowledge I'm also channeling into developing Korean language learning games.
+                    I currently serve as Director of Program Planning, Implementation, and Assessment at the East Carolina University School of Dental Medicine, where I produce reports and analyses for leadership, support admissions decisions with applicant data, and coordinate CODA and SACSCOC accreditation materials. Before that, as Director of Institutional Research at Pitt Community College, I built ETL pipelines, Tableau dashboards, and enrollment forecasts, and prepared IPEDS and UNC System reports. My research background in psycholinguistics gives me a deep understanding of how people learn and process information—knowledge I'm now channeling into two Korean learning projects: a game app that makes Korean fun to practice, and a Korean language course I'm preparing to publish on Udemy.
                 </p>
                 <p>
                     When I'm not diving into data, you'll find me at a cozy café with good coffee and music, working on creative projects. I believe the best work happens when analytical thinking meets creative expression.
@@ -941,8 +991,8 @@
                     </div>
                     <div class="interest-card" style="grid-column: 1 / -1;">
                         <div class="interest-icon">🇰🇷</div>
-                        <h4>Korean Ed-Tech</h4>
-                        <p>Building language learning games to make Korean fun</p>
+                        <h4>Korean Ed-Tech & Teaching</h4>
+                        <p>Building a Korean learning game app and preparing a Korean course for Udemy</p>
                     </div>
                 </div>
             </div>
@@ -1120,10 +1170,10 @@
         </div>
     </section>
 
-    <section class="projects" id="projects">
+    <section class="projects" id="korean">
         <div class="section-header">
-            <p class="section-label">Work</p>
-            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-label">Teaching & Building</p>
+            <h2 class="section-title">Korean Learning Projects</h2>
         </div>
 
         <div class="featured-project fade-in">
@@ -1131,7 +1181,7 @@
                 <span class="featured-badge">🚀 IN DEVELOPMENT</span>
                 <h3>Korean Learning Game App</h3>
                 <p>
-                    Combining my expertise in psycholinguistics, cognitive science, and data analytics to create an engaging language learning experience. Using gamification principles and evidence-based learning strategies to make Korean accessible and fun.
+                    Combining my expertise in psycholinguistics, cognitive science, and data analytics to create an engaging language learning experience. The app uses game mechanics and evidence-based learning strategies, such as spaced practice and retrieval, to make Korean accessible and fun.
                 </p>
                 <a href="#contact" class="btn btn-primary" style="background: var(--warm-white); color: var(--espresso); border-color: var(--warm-white);">Learn More</a>
             </div>
@@ -1143,6 +1193,33 @@
                     </div>
                 </div>
             </div>
+        </div>
+
+        <div class="featured-project fade-in" style="background: linear-gradient(135deg, var(--sage) 0%, var(--coffee) 100%);">
+            <div class="featured-visual">
+                <div class="course-card">
+                    <div class="course-thumb">안녕하세요!</div>
+                    <div class="course-body">
+                        <p class="course-title">Learn Korean</p>
+                        <p class="course-meta">Udemy course · Coming soon</p>
+                    </div>
+                </div>
+            </div>
+            <div class="featured-content">
+                <span class="featured-badge">📚 COMING SOON TO UDEMY</span>
+                <h3>Korean Language Course</h3>
+                <p>
+                    I'm drawing on my M.A. in TESOL, my Ph.D. in Educational Psychology, and years of research on second-language reading and vocabulary learning to create a Korean course for learners. It's built on what research says about how adults learn a new language: clear explanations, plenty of practice, and steady review.
+                </p>
+                <a href="#contact" class="btn btn-primary" style="background: var(--warm-white); color: var(--espresso); border-color: var(--warm-white);">Get Notified at Launch</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="projects" id="projects" style="padding-top: 2rem;">
+        <div class="section-header">
+            <p class="section-label">Work</p>
+            <h2 class="section-title">Data Projects</h2>
         </div>
 
         <div class="projects-grid">
@@ -1224,7 +1301,7 @@
             <h2 class="section-title">Let's Work Together</h2>
         </div>
         <p class="contact-intro">
-            Whether you're interested in data analytics, research collaboration, or my Korean learning app project—I'd love to hear from you.
+            Whether you're interested in data analytics, research collaboration, my Korean learning app, or my upcoming Udemy Korean course—I'd love to hear from you.
         </p>
         <a href="mailto:mjhihi@gmail.com" class="contact-email">mjhihi@gmail.com</a>
         <div class="social-links">
